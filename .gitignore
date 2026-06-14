@@ -1,0 +1,30 @@
+# Isolate local environment and cache files
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Ignore heavy hackathon evaluation datasets and outputs
+scaled_submission.csv
+metrics_output.json
+synthetic_data_access_logs_10L.csv
+synthetic_user_profiles.csv
+data_access_logs.csv
+user_profiles.csv
+
+# Ignore entire data directories
+Data/
+data/
+
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+metrics_output.json
+scaled_submission.csv
+synthetic_data_access_logs_10L.csv
+synthetic_user_profiles.csv
+data_access_logs.csv
+user_profiles.csv
+Data/
+data/
